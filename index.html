@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sinuca no Boteco</title>
+<meta name="description" content="Sinuca 3D em primeira pessoa num boteco brasileiro: contra o bot, com um amigo ou treinando.">
+<meta name="theme-color" content="#0d0805">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23141414'/%3E%3Ccircle cx='16' cy='14' r='7' fill='%23f6f0df'/%3E%3Ctext x='16' y='18' font-family='Arial' font-weight='700' font-size='11' text-anchor='middle' fill='%23141414'%3E8%3C/text%3E%3C/svg%3E">
+<style>html,body{background:#0d0805;height:100%;margin:0;overflow:hidden}#game{touch-action:none;outline:none;width:100vw;height:100vh;display:block;position:fixed;inset:0}</style>
+  <script type="module" crossorigin src="./bundles/main-szcCHo8H.js"></script>
+  <link rel="modulepreload" crossorigin href="./bundles/rolldown-runtime-BLXQ4ufn.js">
+  <link rel="stylesheet" crossorigin href="./bundles/main-BW-3tyg4.css">
+</head>
+<body>
+<canvas id="game" tabindex="-1" aria-label="Mesa de sinuca"></canvas>
+<div id="ui"></div>
+<style>#loading{z-index:90;color:#f8efdc;background:#0d0805;flex-direction:column;justify-content:center;align-items:center;font-family:Segoe UI Variable Text,Segoe UI,system-ui,-apple-system,Roboto,sans-serif;transition:opacity .7s,visibility .7s;display:flex;position:fixed;inset:0;overflow:hidden}#loading.is-done{opacity:0;visibility:hidden;pointer-events:none}#loading .felt{background:radial-gradient(62vmin 62vmin at 50% 45%,#2f8d62 0,#1f6a49 38%,#123f2c 66%,#0000 100%),radial-gradient(120vmin 120vmin at 50% 45%,#1a3a2a 0,#10170f 55%,#0b0705 100%);animation:1.1s step-end both ld-on;position:absolute;inset:0}#loading .felt:after{content:"";opacity:.22;background:repeating-linear-gradient(38deg,#ffffff17 0 1px,#0000 1px 3px),repeating-linear-gradient(-52deg,#0003 0 1px,#0000 1px 4px);position:absolute;inset:0;-webkit-mask:radial-gradient(60vmin 60vmin at 50% 45%,#000,#0000);mask:radial-gradient(60vmin 60vmin at 50% 45%,#000,#0000)}#loading>:not(.felt){position:relative}#loading .rack{--s:clamp(34px, 6.4vmin, 74px);width:calc(var(--s) * 5);height:calc(var(--s) * 4.47);position:relative}#loading .frame{width:calc(var(--s) * 7.6);filter:drop-shadow(0 1.2vmin 1.4vmin #0000008c);position:absolute;top:0;left:50%;overflow:visible;transform:translate(-50%,-21.9%)}#loading .rack i{width:var(--s);height:var(--s);box-sizing:border-box;background:#061c1257;border-radius:50%;place-items:center;display:grid;position:absolute;box-shadow:inset 0 2px 5px #00000059}#loading .rack i:before{content:"";opacity:0;background:radial-gradient(circle at 34% 25%, #fffffff2 0 5%, #ffffff38 16%, transparent 32%), radial-gradient(circle at 42% 35%, transparent 48%, #0009 100%), var(--g);border-radius:50%;transition:opacity .22s,transform .42s cubic-bezier(.3,1.35,.5,1);position:absolute;inset:1.5%;transform:translateY(-1.8vmin)scale(1.18);box-shadow:0 .7vmin 1vmin #00000073}#loading .rack b{color:#1a1410;width:42%;height:42%;font-size:calc(var(--s) * .24);opacity:0;background:#f6f0df;border-radius:50%;place-items:center;font-style:normal;line-height:1;transition:opacity .2s .16s;display:grid;position:relative}#loading .rack i.on:before{opacity:1;transform:none}#loading .rack i.on b{opacity:1}#loading h1{letter-spacing:-.01em;color:#f3d594;text-shadow:0 4px 18px #000000a6;margin:clamp(38px,8vmin,92px) 0 0;font:700 clamp(40px,7.4vmin,88px)/1 Palatino Linotype,Palatino,Georgia,serif}#loading h1 small{letter-spacing:0;color:#f8efdc;font-size:.5em;font-style:italic;font-weight:400}#loading .lbl{color:#f8efdccc;min-height:1.5em;margin-top:12px;font-size:clamp(15px,1.9vmin,20px)}#loading .wait{color:#f8efdc99;opacity:0;margin-top:4px;font-size:14px;animation:.8s 6s forwards ld-wait}#loading.is-error .wait{display:none}@keyframes ld-wait{to{opacity:1}}#loading .err{text-align:center;background:#6e1a10cc;border:1px solid #ff6e5499;border-radius:14px;max-width:min(520px,86vw);margin-top:18px;padding:16px 20px;line-height:1.5;display:none}#loading .err button{color:#291703;cursor:pointer;background:linear-gradient(#f8e6b6,#dfb669 48%,#b98338);border:0;border-radius:12px;margin:12px auto 0;padding:10px 22px;font:600 16px/1.2 inherit;display:block}#loading.is-error .err{display:block}#loading.is-error .lbl{display:none}@keyframes ld-on{0%{opacity:.12}22%{opacity:.75}28%{opacity:.2}46%{opacity:.9}52%{opacity:.5}60%,to{opacity:1}}@media (prefers-reduced-motion:reduce){#loading *{transition:none!important;animation:none!important}}</style>
+<div id="loading" role="status" aria-live="polite">
+  <div class="felt" aria-hidden="true"></div>
+  <div class="rack" aria-hidden="true"><svg class="frame" viewBox="0 0 760 680"><defs><linearGradient id="ldw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a4c2a"/><stop offset=".5" stop-color="#5c2e18"/><stop offset="1" stop-color="#743d20"/></linearGradient></defs><path d="M380 40L718 625H42z" fill="none" stroke="#2a130a" stroke-width="54" stroke-linejoin="round"/><path d="M380 40L718 625H42z" fill="none" stroke="url(#ldw)" stroke-width="46" stroke-linejoin="round"/><path d="M380 27L729 631H31z" fill="none" stroke="#c98a55" stroke-opacity=".5" stroke-width="3" stroke-linejoin="round"/></svg></div>
+  <h1>Sinuca <small>no boteco</small></h1>
+  <div class="lbl">Abrindo o bar</div>
+  <div class="wait">Na primeira vez demora um pouco mais.</div>
+  <div class="err"><b>O jogo não abriu.</b> <span></span><button type="button" onclick="location.reload()">Tentar de novo</button></div>
+</div>
+<script>
+  window.sbLoading = (function () {
+    var el = document.getElementById('loading'), rack = el.querySelector('.rack'), C = ['#17161a', '#f0b429', '#1f52b5', '#cf2f27', '#5d3190', '#ea7323', '#157a4a', '#7f1f28'];
+    var ids = [1, 11, 6, 3, 8, 14, 9, 4, 13, 2, 12, 7, 10, 15, 5], b = [], n = 0, r, c, k = 0, top = 0;
+    for (r = 0; r < 5; r++) for (c = 0; c <= r; c++, k++) {
+      var i = document.createElement('i'), id = ids[k], col = C[id % 8];
+      i.style.left = 'calc(var(--s) * ' + (2 - r / 2 + c) + ')'; i.style.top = 'calc(var(--s) * ' + (r * 0.866) + ')';
+      i.style.setProperty('--g', id > 8 ? 'linear-gradient(#f3ecd9 24%,' + col + ' 24% 76%,#f3ecd9 76%)' : col);
+      i.innerHTML = '<b>' + id + '</b>'; rack.appendChild(i); b.push(i);
+    }
+    return {
+      set: function (p, text) { top = Math.max(top, Math.min(1, p || 0)); var want = Math.round(top * 15); while (n < want) { b[n].style.transitionDelay = '0s'; b[n++].className = 'on'; } if (text) el.querySelector('.lbl').textContent = text; },
+      done: function () { this.set(1); setTimeout(function () { el.className = 'is-done'; setTimeout(function () { el.remove(); }, 900); }, 350); },
+      error: function (text) { el.className = 'is-error'; el.querySelector('.err span').textContent = text || ''; }
+    };
+  })();
+</script>
+<noscript>Este jogo precisa de JavaScript.</noscript>
+</body>
+</html>

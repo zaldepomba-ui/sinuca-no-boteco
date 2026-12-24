@@ -1,0 +1,146 @@
+[
+ {
+  "arquivo": "poster-aurora.webp",
+  "tipo": "poster",
+  "largura": 683,
+  "altura": 1024,
+  "alfa": false,
+  "descricao": "Poster da Cerveja Aurora"
+ },
+ {
+  "arquivo": "poster-samba.webp",
+  "tipo": "poster",
+  "largura": 683,
+  "altura": 1024,
+  "alfa": false,
+  "descricao": "Poster roda de samba, sexta 20h"
+ },
+ {
+  "arquivo": "poster-sinuca.webp",
+  "tipo": "poster",
+  "largura": 683,
+  "altura": 1024,
+  "alfa": false,
+  "descricao": "Poster campeonato de sinuca do bairro"
+ },
+ {
+  "arquivo": "poster-futebol.webp",
+  "tipo": "poster",
+  "largura": 683,
+  "altura": 1024,
+  "alfa": false,
+  "descricao": "Poster futebol de varzea: Unidos da Vila x Esporte Clube Ladeira"
+ },
+ {
+  "arquivo": "foto-time.webp",
+  "tipo": "foto",
+  "largura": 1024,
+  "altura": 683,
+  "alfa": false,
+  "descricao": "Time de varzea (foto antiga, sem moldura)"
+ },
+ {
+  "arquivo": "foto-ladeira.webp",
+  "tipo": "foto",
+  "largura": 1024,
+  "altura": 683,
+  "alfa": false,
+  "descricao": "Rua de ladeira com casario (foto antiga, sem moldura)"
+ },
+ {
+  "arquivo": "foto-praia.webp",
+  "tipo": "foto",
+  "largura": 1024,
+  "altura": 683,
+  "alfa": false,
+  "descricao": "Praia com morro ao fundo (foto antiga, sem moldura)"
+ },
+ {
+  "arquivo": "foto-sinuca.webp",
+  "tipo": "foto",
+  "largura": 1024,
+  "altura": 683,
+  "alfa": false,
+  "descricao": "Senhores jogando sinuca (foto antiga, sem moldura)"
+ },
+ {
+  "arquivo": "flamula-vila.webp",
+  "tipo": "flamula",
+  "largura": 679,
+  "altura": 1024,
+  "alfa": true,
+  "descricao": "Flamula do time inventado Unidos da Vila, com haste e cordao; fundo transparente"
+ },
+ {
+  "arquivo": "flamula-ladeira.webp",
+  "tipo": "flamula",
+  "largura": 673,
+  "altura": 1024,
+  "alfa": true,
+  "descricao": "Flamula do time inventado E. C. Ladeira, com haste e cordao; fundo transparente"
+ },
+ {
+  "arquivo": "flamula-aurora.webp",
+  "tipo": "flamula",
+  "largura": 687,
+  "altura": 1024,
+  "alfa": true,
+  "descricao": "Flamula do time inventado Aurora F. C., com haste e cordao; fundo transparente"
+ },
+ {
+  "arquivo": "flamula-canarinhos.webp",
+  "tipo": "flamula",
+  "largura": 685,
+  "altura": 1024,
+  "alfa": true,
+  "descricao": "Flamula do time inventado Canarios do Morro, com haste e cordao; fundo transparente"
+ },
+ {
+  "arquivo": "quadro-cardapio.webp",
+  "tipo": "quadro",
+  "largura": 683,
+  "altura": 1024,
+  "alfa": false,
+  "descricao": "Quadro-negro com cardapio e precos (sem moldura: fazer em 3D)"
+ },
+ {
+  "arquivo": "rotulos-atlas.webp",
+  "tipo": "atlas",
+  "largura": 1024,
+  "altura": 768,
+  "alfa": false,
+  "descricao": "12 rotulos de garrafa; grade 4x3, celulas 256x256, linha a linha de cima: Aurora, Serra Velha, Ladeira, Boa Prosa / Sereno, Jatobá, Três Marias, Candeeiro / Vila Nova, Sabiá, Mandacaru, Luar"
+ },
+ {
+  "arquivo": "ladrilho.webp",
+  "tipo": "textura",
+  "largura": 1024,
+  "altura": 1024,
+  "alfa": false,
+  "descricao": "Ladrilho hidraulico verde/creme/terracota, 4x4 azulejos, repetivel (1 repeticao = 0,8 m, azulejo de 20 cm)"
+ },
+ {
+  "arquivo": "rua-chuva.webp",
+  "tipo": "fundo",
+  "largura": 1024,
+  "altura": 512,
+  "alfa": false,
+  "descricao": "Rua brasileira chuvosa a noite, para fora da janela (2:1, emissivo)"
+ },
+ {
+  "arquivo": "calendario.webp",
+  "tipo": "calendario",
+  "largura": 683,
+  "altura": 1024,
+  "alfa": false,
+  "descricao": "Calendario de parede, dezembro 2026, Armazem Dois Irmaos (ficticio)"
+ },
+ {
+  "arquivo": "neon-bar-do-ze.svg",
+  "tipo": "neon",
+  "largura": 730,
+  "altura": 250,
+  "alfa": true,
+  "descricao": "Letreiro Bar do Ze: tracos centrais (10 paths M/C, stroke #ff7a2a, viewBox 0 0 730 250) para tubo 3D"
+ }
+]
