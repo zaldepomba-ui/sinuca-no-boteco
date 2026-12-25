@@ -36,3 +36,5 @@ Originais deste projeto: bossa.ogg, choro.ogg, samba.ogg (composicao e render em
 ## m/ (versão de celular)
 
 Cópias menores dos arquivos acima (texturas, modelos e sons), feitas por `tools/gerar-leve.mjs`. Cada uma segue a licença do original.
+
+`maos-leves/` e `retratos/`: feitos a partir dos próprios arquivos do jogo (maos/ e rocketbox/), mesmas licenças deles.

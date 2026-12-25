@@ -20,7 +20,7 @@
     if (window.sbLoading) avisa(); else addEventListener('DOMContentLoaded', avisa);
   }, true);
 </script>
-  <script type="module" crossorigin src="./bundles/main-BusvkBdJ.js"></script>
+  <script type="module" crossorigin src="./bundles/main-BkjrYjnM.js"></script>
   <link rel="modulepreload" crossorigin href="./bundles/rolldown-runtime-BLXQ4ufn.js">
   <link rel="stylesheet" crossorigin href="./bundles/main-BM0k_ZFq.css">
 </head>
@@ -48,7 +48,7 @@
       i.innerHTML = '<b>' + id + '</b>'; rack.appendChild(i); b.push(i);
     }
     // a barra anda na placa (transform): continua andando enquanto o programa esta ocupado montando o bar
-    var barra = el.querySelector('.bar u'), anda = null, ate = 0;
+    var barra = el.querySelector('.bar u'), anda = null, ate = 0, cheia = -1;      // cheia: a ultima vez que a barra foi mandada andar (perguntar onde ela esta custa caro no celular)
     function enche(p) {
       if (!barra.animate) { barra.style.transform = 'scaleX(' + p + ')'; return; }
       var m = getComputedStyle(barra).transform, de = m && m !== 'none' ? +m.slice(7).split(',')[0] : 0, a = Math.max(de, p), d = p >= 1 ? 0 : (0.985 - a) * 0.45, k = function (v, o) { return { transform: 'scaleX(' + v + ')', offset: o }; };
@@ -56,7 +56,7 @@
       anda = barra.animate(p >= 1 ? [k(de, 0), k(1, 1)] : [k(de, 0), k(a, 0.02), k(a + d * 0.45, 0.15), k(a + d * 0.8, 0.45), k(a + d, 1)], { duration: p >= 1 ? 250 : 24000, fill: 'forwards' });
     }
     var api = {
-      set: function (p, text) { p = Math.min(1, p || 0); if (p > ate) { ate = p; enche(p); } top = Math.max(top, p); var want = Math.round(top * 15); while (n < want) { b[n].style.transitionDelay = '0s'; b[n++].className = 'on'; } if (text) el.querySelector('.lbl').textContent = text; },
+      set: function (p, text) { p = Math.min(1, p || 0); if (p > ate) { ate = p; if (p >= 1 || p - cheia > 0.015) { cheia = p; enche(p); } } top = Math.max(top, p); var want = Math.round(top * 15); while (n < want) { b[n].style.transitionDelay = '0s'; b[n++].className = 'on'; } if (text) el.querySelector('.lbl').textContent = text; },
       done: function () { try { sessionStorage.removeItem('sbRecarga'); } catch (x) { /* sem armazenamento */ } if (olha) olha.disconnect(); this.set(1); setTimeout(function () { el.className = 'is-done'; setTimeout(function () { el.remove(); }, 900); }, 350); },
       error: function (text) {
         if (window.sbFalhou) text = 'Um arquivo não baixou (' + window.sbFalhou + '). Veja se a internet está funcionando e tente de novo.';
@@ -81,6 +81,9 @@
     };
     try {
       var olha = new PerformanceObserver(function (l) {
+        if (l.getEntries().some(function (e) { return e.name.indexOf('/m/tex-bar-atlas.webp') > 0; })) {      // celular: os mesmos, nas versoes leves
+          olha.disconnect(); return poe('fetch', '', 'm/tex-taco-cor.webp m/tex-taco-orm.webp m/tex-taco-giz.webp m/tex-mesa-pano.webp m/tex-mesa-uso.webp m/tex-mesa-madeira_diff.webp m/tex-mesa-madeira_nor.webp m/tex-mesa-metal.webp m/rocketbox-figurantes-atlas-cor.webp m/rocketbox-figurantes-atlas-nor.webp');
+        }
         if (!l.getEntries().some(function (e) { return e.name.indexOf('/tex/bar-atlas.webp') > 0; })) return;
         olha.disconnect();
         poe('image', 'tex/', 'taco-cor.webp taco-orm.jpg taco-giz.webp mesa-pano.jpg mesa-uso.jpg mesa-madeira_diff.jpg mesa-madeira_nor.jpg mesa-metal.jpg');
