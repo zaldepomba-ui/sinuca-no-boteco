@@ -32,3 +32,7 @@ Originais deste projeto: bossa.ogg, choro.ogg, samba.ogg (composicao e render em
 
 ## Maos (maos/)
 - `rafael.*`, `zeze.*`, `camila.*` (malha .bin, poses .json, texturas -cor/-nor/-orm.webp): feitas aqui por `src/people/corpo/gerar/`, a partir das maos dos proprios corpos Microsoft Rocketbox (MIT, ver ../LICENSE-ROCKETBOX.md): subdivididas, esculpidas (juntas, tendoes, veias, unhas) e pintadas por script. Nenhuma outra fonte.
+
+## m/ (versão de celular)
+
+Cópias menores dos arquivos acima (texturas, modelos e sons), feitas por `tools/gerar-leve.mjs`. Cada uma segue a licença do original.
