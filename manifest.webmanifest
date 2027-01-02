@@ -1,0 +1,9 @@
+{
+  "name": "Sinuca no Boteco", "short_name": "Sinuca", "lang": "pt-BR", "description": "Sinuca 3D em primeira pessoa num boteco brasileiro.",
+  "start_url": "./", "scope": "./", "display": "standalone", "orientation": "any", "background_color": "#0d0805", "theme_color": "#0d0805",
+  "icons": [
+    { "src": "assets/icone/192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icone/512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icone/512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
